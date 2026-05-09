@@ -1,0 +1,22 @@
+{
+  "name": "test-cypress-colmeia",
+  "version": "1.0.0",
+  "description": "Testes automatizados em Cypress para a aplicação QA da Colmeia.",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pedroha-mad/test-cypress-colmeia.git"
+  },
+  "keywords": ["cypress", "qa", "automacao", "testes"],
+  "author": "Pedro H.",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.14.2"
+  }
+}
